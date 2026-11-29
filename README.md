@@ -54,8 +54,4 @@
 </p>
 
 
-### 📊 Stats
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=ItzNeyruu&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak" />
-</p>
-
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Pul880471&theme=python-dark" alt="GitHub Streak" /></a>
