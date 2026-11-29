@@ -1,4 +1,13 @@
-<h1 align="center">Hey, I'm Pul 👋</h1>
+<div align="center">
+
+<!-- Header Typing SVG -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=89B4FA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Pul+%F0%9F%91%8B" alt="Typing SVG" />
+
+</div>
+
+---
+
+### `Pul880471@Github`
 
 <p align="center">
   <b>15 y/o (almost 16) • 10th Grade • Android & Kernel Tinkering</b>
@@ -43,3 +52,10 @@
 <p align="center">
   <sub>Just messing around with kernels, audio gear, and random builds.</sub>
 </p>
+
+
+### 📊 Stats
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=ItzNeyruu&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak" />
+</p>
+
