@@ -8,10 +8,21 @@
 ---
 
 ### `Pul880471@Github`
-
-<p align="center">
-  <b>15 y/o (almost 16) • 10th Grade • Android & Kernel Tinkering</b>
-</p>
+```text
+OS       : Windows 11 Pro 26H2
+From     : Indonesia (Makassar)
+Age      : 15 (soon 16)
+Grade    : X TKJ
+Focus    : Hardware Reverse Engineering, Android Kernel Development
+Laptop   : Lenovo ThinkPad T14 Gen 1 Intel
+Hobbies  : Playing games, Listen To Music
+```
+### `Pul880471 Social Media`
+```text
+TikTok    : @smasnuga545g
+Telegram  : FastbootIsMissingYouNeedEDL
+Instagram : pulwastaken58 
+```
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pul880471&style=for-the-badge" alt="Profile Views" />
