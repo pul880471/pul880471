@@ -34,6 +34,7 @@ Instagram : pulwastaken58
 
 * **[begonia_kernel_MrB4ll5](https://github.com/pul880471/begonia_kernel_MrB4ll5)** — Custom Linux 4.14 kernel work for `begonia` (`mt6785`) with KernelSU-Next and GPU tuning.
 * **[Auralis-Music](https://github.com/pul880471/Auralis-Music)** - Custom Hi-Res Music Player using rust, cpp, kotlin, java. native fiio dac support
+* **[begonia-devuan](https://github.com/pul880471/begonia-devuan)** - Devuan ARM64 on Redmi Note 8 Pro with U-Boot.
 
 ---
 
