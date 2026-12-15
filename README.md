@@ -30,20 +30,6 @@ Instagram : pulwastaken58
 
 ---
 
-### 🛠️ Setup & Daily Gear
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Laptop-ThinkPad%20T14%20Gen%201%20Intel-111111?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OS-Windows%2010%20Pro-111111?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Audio-KZ%20EDC%20Pro%20%2B%20JCally%20JM12%20DAC-111111?style=for-the-badge" />
-</p>
-
-* **Laptop:** Lenovo ThinkPad T14 Gen 1 (Intel)
-* **OS:** Windows 10 Pro
-* **Audio Gear:** KZ EDC Pro + JCally JM12 DAC
-
----
-
 ### 🚀 Highlighted Work
 
 * **[begonia_kernel_MrB4ll5](https://github.com/pul880471/begonia_kernel_MrB4ll5)** — Custom Linux 4.14 kernel work for `begonia` (`mt6785`) with KernelSU-Next and GPU tuning.
