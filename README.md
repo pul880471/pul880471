@@ -30,16 +30,6 @@ Instagram : pulwastaken58
 
 ---
 
-### 📋 Bio & Info
-
-* **Name:** Pul
-* **Grade:** 10th Grade
-* **Age:** 15 (almost 16)
-* **Hobby:** Tinkering with phones, custom kernels, and breaking/fixing stuff until it works
-* **Vibe:** Keeping things simple, functional, and hands-on
-
----
-
 ### 🛠️ Setup & Daily Gear
 
 <p align="center">
